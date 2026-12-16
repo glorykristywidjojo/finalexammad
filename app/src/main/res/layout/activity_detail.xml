@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:fitsSystemWindows="true"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView android:id="@+id/tvTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Consultation Detail" android:textSize="24sp" android:paddingVertical="8dp" />
+        <TextView android:id="@+id/tvDetail" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="" android:textSize="16sp" android:paddingVertical="8dp" />
+        <EditText android:id="@+id/etFeedback" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:hint="Write feedback" android:inputType="textMultiLine" android:minLines="3" />
+        <Button android:id="@+id/btnApprove" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Approve" />
+        <Button android:id="@+id/btnReject" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="Reject" />
+    </LinearLayout>
+</LinearLayout>
